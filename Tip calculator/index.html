@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" type="text/css" href="style.css"/>
+        <title> Tip Calculator </title>
+    </head>
+    <body>
+        <div class="container">
+                    
+            <h1> Tip Calculator</h1>
+
+                <label for="bill"> What's the bill amount?</label>
+                <br/><br/>
+                <input type="text" id="bill" />
+                <br/><br/>
+                <label for="percentage"> Tip percentage:</label>
+                <br/><br/>
+                <select id="percentage">
+                    <option value="10"> 10%</option>
+                    <option value="15"> 15%</option>
+                    <option value="20"> 20%</option>  
+                </select>
+                <br/><br/>
+                <button id="calculate" onclick="calcBtnPressed()"> Calculate </button>
+                <br/>
+                <p > Tip amount: </p>
+                
+                <p id="amount">R0.00</p>
+
+                <script>
+                    function calcBtnPressed(){
+                        var tipAmountSelected = document.getElementById("percentage").value;
+                        var billAmount = parseFloat(document.getElementById("bill").value);
+                        var tipAmount;
+
+                        var tipPercent = parseFloat(document.getElementById("percentage").value);
+                        var tipAmount = billAmount * (tipPercent / 100);
+
+
+                        switch(tipAmountSelected){
+                            case "10": 
+                                tipAmount = billAmount * 10/100;
+                                break;
+                            case "15": 
+                                tipAmount = billAmount * 15/100;
+                                break;
+                            case "20": 
+                                tipAmount = billAmount * 20/100;
+                                break;
+                            
+                        }
+                        document.getElementById("amount").innerHTML = "R"+tipAmount.toFixed(2);
+                    }
+
+                </script>
+
+        </div>
+    </body>
+
+</html>

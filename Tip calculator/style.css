@@ -1,0 +1,173 @@
+/* Universal Selector - Applies to ALL elements */
+        * {
+            /* Includes padding and border in element's total width/height */
+            box-sizing: border-box;
+            /* Removes default margin from all elements */
+            margin: 0;
+            /* Removes default padding from all elements */
+            padding: 0;
+            /* Sets default font family with fallbacks */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        /* Styles for the entire page body */
+        body {
+            /* Sets light gray background color */
+            background-color: #f5f5f5;
+            /* Uses flexbox for layout */
+            display: flex;
+            /* Centers content horizontally */
+            justify-content: center;
+            /* Centers content vertically */
+            align-items: center;
+            /* Ensures body takes at least full viewport height */
+            min-height: 100vh;
+            /* Adds space around content inside body */
+            padding: 20px;
+        }
+        
+        /* Styles for the main container div */
+        .container {
+            /* Sets white background */
+            background-color: white;
+            /* Rounds the corners */
+            border-radius: 10px;
+            /* Adds subtle shadow for depth */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            /* Adds internal spacing */
+            padding: 30px;
+            /* Makes container take full available width */
+            width: 100%;
+            /* Limits maximum width to 400px */
+            max-width: 400px;
+        }
+        
+        /* Styles for the main heading */
+        h1 {
+            /* Centers the text */
+            text-align: center;
+            /* Sets dark gray color */
+            color: #333;
+            /* Adds space below the heading */
+            margin-bottom: 25px;
+            /* Makes font semi-bold */
+            font-weight: 600;
+            /* Sets larger font size */
+            font-size: 28px;
+        }
+        
+        /* Styles for form labels */
+        label {
+            /* Makes label a block element (takes full width) */
+            display: block;
+            /* Adds space below each label */
+            margin-bottom: 8px;
+            /* Sets medium gray color */
+            color: #555;
+            /* Makes font medium weight */
+            font-weight: 500;
+        }
+        
+        /* Styles for input fields and dropdown */
+        input, select {
+            /* Makes elements take full container width */
+            width: 100%;
+            /* Adds internal spacing: 12px top/bottom, 15px left/right */
+            padding: 12px 15px;
+            /* Adds light gray border */
+            border: 1px solid #ddd;
+            /* Rounds the corners */
+            border-radius: 5px;
+            /* Sets readable font size */
+            font-size: 16px;
+            /* Adds small space below */
+            margin-bottom: 5px;
+            /* Smooth transition for border color changes */
+            transition: border-color 0.3s;
+        }
+        
+        /* Styles when input/select is focused (clicked/tabbed into) */
+        input:focus, select:focus {
+            /* Removes default browser outline */
+            outline: none;
+            /* Changes border to blue when focused */
+            border-color: #4a90e2;
+            /* Adds blue glow effect around element */
+            box-shadow: 0 0 0 2px rgba(74, 144, 226, 0.2);
+        }
+        
+        /* Styles for the calculate button */
+        button {
+            /* Makes button full width */
+            width: 100%;
+            /* Sets blue background color */
+            background-color: #4a90e2;
+            /* Sets white text color */
+            color: white;
+            /* Removes default border */
+            border: none;
+            /* Rounds the corners */
+            border-radius: 5px;
+            /* Adds internal spacing */
+            padding: 14px;
+            /* Sets readable font size */
+            font-size: 16px;
+            /* Makes font bold */
+            font-weight: 600;
+            /* Changes cursor to pointer on hover */
+            cursor: pointer;
+            /* Smooth transition for background color changes */
+            transition: background-color 0.3s;
+            /* Adds space above the button */
+            margin-top: 10px;
+        }
+        
+        /* Styles for button when hovered over */
+        button:hover {
+            /* Darkens blue color on hover */
+            background-color: #3a7bc8;
+        }
+        
+        /* Styles for the result display area */
+        .result {
+            /* Adds space above the result area */
+            margin-top: 25px;
+            /* Adds internal spacing */
+            padding: 15px;
+            /* Sets light gray background */
+            background-color: #f9f9f9;
+            /* Rounds the corners */
+            border-radius: 5px;
+            /* Centers the text */
+            text-align: center;
+        }
+        
+        /* Styles for paragraphs inside result area */
+        .result p {
+            /* Adds space below each paragraph */
+            margin-bottom: 8px;
+            /* Sets medium gray color */
+            color: #666;
+        }
+        
+        /* Styles for the calculated amount display */
+        #amount {
+            /* Sets larger font size */
+            font-size: 24px;
+            /* Makes font extra bold */
+            font-weight: 700;
+            /* Sets blue color to highlight amount */
+            color: #4a90e2;
+        }
+        
+        /* Styles for grouping form inputs */
+        .input-group {
+            /* Adds space below each input group */
+            margin-bottom: 20px;
+        }
+        
+        /* Hides line breaks (since we're using proper spacing now) */
+        br {
+            /* Makes <br> elements not display */
+            display: none;
+        }
